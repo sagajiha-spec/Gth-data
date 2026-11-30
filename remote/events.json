@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "updatedAt": "2026-11-30T01:59:01Z",
+ "updatedAt": "2026-11-30T02:24:43Z",
  "_comment": "자동 생성 파일 — 직접 고치지 말고 schedule/events.json·raids.json을 고친 뒤 tools/build_schedule.py 실행. title은 9개 언어, label은 종류 이름.",
  "events": [
   {
@@ -6280,6 +6280,124 @@
       "de": "2× Fang-Sternenstaub",
       "es": "2× polvoestelar al atrapar",
       "it": "2× polvere di stelle per cattura"
+     }
+    }
+   ]
+  },
+  {
+   "id": "event-2026-12-11-squirtle",
+   "category": "event",
+   "region": "overseas",
+   "timeMode": "fixed_tz",
+   "start": "2026-12-11T13:00:00",
+   "end": "2027-08-31T20:00:00",
+   "title": {
+    "ko": "블루 포켓몬 제트 콜라보 이벤트 (ANA · 일본 공항)",
+    "ja": "「ポケモンジェット 青」連動イベント",
+    "en": "Blue Pokémon Jet Collaboration Events (ANA · Japan airports)",
+    "zh-Hant": "「藍色寶可夢噴射機」聯動活動（ANA・日本機場）",
+    "zh-Hans": "「蓝色宝可梦喷射机」联动活动（ANA・日本机场）",
+    "fr": "Évènements Avion Pokémon bleu (ANA · aéroports du Japon)",
+    "de": "Events zum Blauen Pokémon-Jet (ANA · Flughäfen in Japan)",
+    "es": "Eventos del Avión Pokémon Azul (ANA · aeropuertos de Japón)",
+    "it": "Eventi Aereo Pokémon blu (ANA · aeroporti del Giappone)"
+   },
+   "label": {
+    "ko": "이벤트",
+    "ja": "イベント",
+    "en": "Event",
+    "zh-Hant": "活動",
+    "zh-Hans": "活动",
+    "fr": "Évènement",
+    "de": "Event",
+    "es": "Evento",
+    "it": "Evento"
+   },
+   "summary": {},
+   "priority": [],
+   "pokemonRefs": [
+    {
+     "dex": 7,
+     "formId": "normal"
+    }
+   ],
+   "sourceUrl": "https://pokemongo.com/news",
+   "footnoteIds": [],
+   "alarmPresetsMin": [
+    60,
+    0
+   ],
+   "sources": [
+    "https://pokemongo.com/en/news/2026_ana_blue",
+    "https://pokemongo.com/ja/news/2026_ana_blue"
+   ],
+   "about": {
+    "ko": "포켓몬 30주년 '블루 포켓몬 제트' 취항 기념, 일본 공항에서 열리는 ANA 콜라보(12/11 13:00 ~ 2027/8/31 20:00 일본 시각). 대상 공항의 ANA 포켓스톱·체육관에서 레이드와 시간제한 리서치를 할 수 있어요.",
+    "ja": "ポケモン30周年特別企画「ポケモンジェット 青」就航記念、日本の空港でのANAコラボ（12/11 13:00〜2027/8/31 20:00 日本時間）。対象空港のANAポケストップ・ジムでレイドとタイムチャレンジ。",
+    "en": "ANA collaboration at Japanese airports for the Blue Pokémon Jet launch, part of Pokémon's 30th anniversary (Dec 11, 13:00 – Aug 31, 2027, 20:00 Japan time). Raids and Timed Research at ANA PokéStops and Gyms in participating airports.",
+    "zh-Hant": "寶可夢30週年「藍色寶可夢噴射機」首航紀念，在日本機場舉辦的ANA聯動（12/11 13:00～2027/8/31 20:00 日本時間）。可在指定機場的ANA寶可補給站・道館進行團體戰與限時調查。",
+    "zh-Hans": "宝可梦30周年「蓝色宝可梦喷射机」首航纪念，在日本机场举办的ANA联动（12/11 13:00～2027/8/31 20:00 日本时间）。可在指定机场的ANA宝可补给站・道馆进行团体战与限时调查。",
+    "fr": "Collaboration ANA dans des aéroports japonais pour le lancement de l’Avion Pokémon bleu, pour les 30 ans de Pokémon (du 11/12 13 h au 31/08/2027 20 h, heure du Japon). Raids et Études ponctuelles aux PokéStops et Arènes ANA des aéroports participants.",
+    "de": "ANA-Kollaboration an japanischen Flughäfen zum Start des Blauen Pokémon-Jets (30 Jahre Pokémon; 11. Dez. 13:00 – 31. Aug. 2027, 20:00 japanische Zeit). Raids und Befristete Forschung an ANA-PokéStops und -Arenen der teilnehmenden Flughäfen.",
+    "es": "Colaboración de ANA en aeropuertos de Japón por el estreno del Avión Pokémon Azul, por el 30.º aniversario de Pokémon (11 dic. 13:00 – 31 ago. 2027 20:00, hora de Japón). Incursiones e investigación temporal en Poképaradas y gimnasios de ANA de los aeropuertos participantes.",
+    "it": "Collaborazione ANA negli aeroporti giapponesi per il debutto dell’Aereo Pokémon blu, per i 30 anni dei Pokémon (11 dic. 13:00 – 31 ago. 2027 20:00, ora del Giappone). Raid e ricerche a tempo ai Pokéstop e alle Palestre ANA degli aeroporti aderenti."
+   },
+   "tz": "Asia/Tokyo",
+   "countryCode": "JP",
+   "detailSources": [
+    "https://pokemongo.com/en/news/2026_ana_blue",
+    "https://pokemongo.com/ja/news/2026_ana_blue"
+   ],
+   "spawnGroups": [
+    {
+     "kind": "raid",
+     "reward": {
+      "ko": "블루 포켓몬 제트 배경 · 체육관마다 하루 1번",
+      "ja": "「ポケモンジェット 青」の背景・ジムごとに1日1回",
+      "en": "Blue Pokémon Jet background · once per Gym per day",
+      "zh-Hant": "藍色寶可夢噴射機背景・每座道館每天1次",
+      "zh-Hans": "蓝色宝可梦喷射机背景・每座道馆每天1次",
+      "fr": "Fond Avion Pokémon bleu · 1 fois par Arène et par jour",
+      "de": "Hintergrund Blauer Pokémon-Jet · 1× pro Arena und Tag",
+      "es": "Fondo del Avión Pokémon Azul · 1 vez por gimnasio al día",
+      "it": "Sfondo Aereo Pokémon blu · 1 volta per Palestra al giorno"
+     },
+     "mons": [
+      {
+       "dex": 7,
+       "formId": "normal",
+       "shiny": true
+      }
+     ]
+    },
+    {
+     "kind": "research",
+     "reward": {
+      "ko": "공항에서 받는 시간제한 리서치 (1번, 받은 뒤 3일 안)",
+      "ja": "空港で受け取るタイムチャレンジ（1回・受け取りから3日）",
+      "en": "Timed Research at an airport (once, expires in 3 days)",
+      "zh-Hant": "在機場領取的限時調查（1次・領取後3天內）",
+      "zh-Hans": "在机场领取的限时调查（1次・领取后3天内）",
+      "fr": "Étude ponctuelle à l’aéroport (1 fois, 3 jours)",
+      "de": "Befristete Forschung am Flughafen (1×, 3 Tage)",
+      "es": "Investigación temporal en el aeropuerto (1 vez, 3 días)",
+      "it": "Ricerca a tempo in aeroporto (1 volta, 3 giorni)"
+     },
+     "mons": []
+    }
+   ],
+   "todo": [
+    {
+     "text": {
+      "ko": "3단계 공항: 주부·노토·히로시마·오카야마·이타미·간사이·고베",
+      "ja": "第3弾空港：中部・能登・広島・岡山・伊丹・関西・神戸",
+      "en": "Phase 3 airports: Chubu, Noto, Hiroshima, Okayama, Itami, Kansai, Kobe",
+      "zh-Hant": "第三階段機場：中部・能登・廣島・岡山・伊丹・關西・神戶",
+      "zh-Hans": "第三阶段机场：中部・能登・广岛・冈山・伊丹・关西・神户",
+      "fr": "Aéroports phase 3 : Chubu, Noto, Hiroshima, Okayama, Itami, Kansai, Kobe",
+      "de": "Phase-3-Flughäfen: Chubu, Noto, Hiroshima, Okayama, Itami, Kansai, Kobe",
+      "es": "Aeropuertos fase 3: Chubu, Noto, Hiroshima, Okayama, Itami, Kansai, Kobe",
+      "it": "Aeroporti fase 3: Chubu, Noto, Hiroshima, Okayama, Itami, Kansai, Kobe"
      }
     }
    ]
