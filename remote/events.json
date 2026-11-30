@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "updatedAt": "2026-11-28T03:08:11Z",
+ "updatedAt": "2026-11-30T01:04:03Z",
  "_comment": "자동 생성 파일 — 직접 고치지 말고 schedule/events.json·raids.json을 고친 뒤 tools/build_schedule.py 실행. title은 9개 언어, label은 종류 이름.",
  "events": [
   {
@@ -5242,15 +5242,29 @@
     {
      "code": "custom",
      "text": {
-      "ko": "GO 패스 디럭스: 체육관 포토디스크를 돌리면 무료 레이드패스 하루 최대 2장 · 필드리서치 보상 이상한사탕",
-      "ja": "GOパスデラックス：ジムのフォトディスクを回すと無料のレイドパスが1日最大2枚・フィールドリサーチでふしぎなアメ",
-      "en": "GO Pass Deluxe: up to 2 free Raid Passes per day from Gym Photo Discs · Field Research rewards Rare Candy",
-      "zh-Hant": "GO Pass豪華版：轉動道館照片圓盤每天最多2張免費團體戰入場券・田野調查獎勵神奇糖果",
-      "zh-Hans": "GO Pass豪华版：转动道馆照片圆盘每天最多2张免费团体战入场券・田野调查奖励神奇糖果",
-      "fr": "Passe GO Deluxe : jusqu’à 2 Passe de Raid gratuits par jour aux Disques Photo d’Arène · Études de terrain : Super Bonbon",
-      "de": "GO-Pass-Deluxe: bis zu 2 kostenlose Raid-Passe pro Tag von Arena-Fotoscheiben · Feldforschung: Sonderbonbon",
-      "es": "Pase de GO deluxe: hasta 2 Pase de incursión gratis al día de los Discos Foto de gimnasio · Investigación de campo: Caramelo Raro",
-      "it": "Biglietto GO deluxe: fino a 2 Biglietto raid gratuiti al giorno dai Photo Disc delle Palestre · Ricerca sul campo: Caramella Rara"
+      "ko": "GO 패스 디럭스: 체육관 포토디스크를 돌리면 무료 레이드패스 하루 최대 2장",
+      "ja": "GOパスデラックス：ジムのフォトディスクを回すと無料のレイドパスが1日最大2枚",
+      "en": "GO Pass Deluxe: up to 2 free Raid Passes per day from Gym Photo Discs",
+      "zh-Hant": "GO Pass豪華版：轉動道館照片圓盤每天最多2張免費團體戰入場券",
+      "zh-Hans": "GO Pass豪华版：转动道馆照片圆盘每天最多2张免费团体战入场券",
+      "fr": "Passe GO Deluxe : jusqu’à 2 Passe de Raid gratuits par jour aux Disques Photo d’Arène",
+      "de": "GO-Pass-Deluxe: bis zu 2 kostenlose Raid-Passe pro Tag von Arena-Fotoscheiben",
+      "es": "Pase de GO deluxe: hasta 2 Pase de incursión gratis al día de los Discos Foto de gimnasio",
+      "it": "Biglietto GO deluxe: fino a 2 Biglietto raid gratuiti al giorno dai Photo Disc delle Palestre"
+     }
+    },
+    {
+     "code": "custom",
+     "text": {
+      "ko": "필드리서치: 이벤트 과제를 완료하면 이상한사탕 (모든 트레이너)",
+      "ja": "フィールドリサーチ：イベントのタスクを達成するとふしぎなアメ（全トレーナー）",
+      "en": "Field Research: complete event tasks for Rare Candy (all Trainers)",
+      "zh-Hant": "田野調查：完成活動課題可獲得神奇糖果（所有訓練家）",
+      "zh-Hans": "田野调查：完成活动课题可获得神奇糖果（所有训练家）",
+      "fr": "Études de terrain : Super Bonbon en accomplissant les études de l’évènement (tous les Dresseurs)",
+      "de": "Feldforschung: Sonderbonbon für Event-Aufgaben (alle Trainer)",
+      "es": "Investigación de campo: Caramelo Raro al completar tareas del evento (todos los Entrenadores)",
+      "it": "Ricerca sul campo: Caramella Rara completando le ricerche dell’evento (tutti gli Allenatori)"
      }
     },
     {
