@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "updatedAt": "2026-11-30T01:04:03Z",
+ "updatedAt": "2026-11-30T01:38:28Z",
  "_comment": "자동 생성 파일 — 직접 고치지 말고 schedule/events.json·raids.json을 고친 뒤 tools/build_schedule.py 실행. title은 9개 언어, label은 종류 이름.",
  "events": [
   {
@@ -4264,6 +4264,233 @@
     "https://pokemongohub.net/post/event/pokemon-go-tropical-paradise-2026/",
     "https://leekduck.com/events/tropical-paradise-2026/"
    ],
+   "spawnGroups": [
+    {
+     "kind": "wild",
+     "mons": [
+      {
+       "dex": 79,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 90,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 278,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 287,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 143,
+       "formId": "normal",
+       "shiny": true,
+       "rare": true
+      }
+     ]
+    },
+    {
+     "kind": "wild",
+     "from": "2026-12-04 10:00",
+     "until": "2026-12-07 20:00",
+     "mons": [
+      {
+       "dex": 187,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 270,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 285,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 103,
+       "formId": "alola",
+       "shiny": true,
+       "rare": true
+      }
+     ]
+    },
+    {
+     "kind": "raid",
+     "tier": "1",
+     "mons": [
+      {
+       "dex": 50,
+       "formId": "alola",
+       "shiny": true
+      },
+      {
+       "dex": 592,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 769,
+       "formId": "normal",
+       "shiny": true
+      }
+     ]
+    },
+    {
+     "kind": "raid",
+     "tier": "3",
+     "mons": [
+      {
+       "dex": 771,
+       "formId": "normal",
+       "shiny": true
+      }
+     ]
+    },
+    {
+     "kind": "research",
+     "reward": {
+      "ko": "+ 메가야도란 메가 에너지",
+      "ja": "+ ヤドランのメガエナジー",
+      "en": "+ Slowbro Mega Energy",
+      "zh-Hant": "+ 呆殼獸的超級能量",
+      "zh-Hans": "+ 呆壳兽的超级能量",
+      "fr": "+ Méga-Énergie Flagadoss",
+      "de": "+ Lahmus-Mega-Energie",
+      "es": "+ Megaenergía de Slowbro",
+      "it": "+ Megaenergia di Slowbro"
+     },
+     "mons": [
+      {
+       "dex": 54,
+       "formId": "normal"
+      },
+      {
+       "dex": 72,
+       "formId": "normal"
+      },
+      {
+       "dex": 90,
+       "formId": "normal",
+       "shiny": true
+      }
+     ]
+    }
+   ],
+   "tiles": [
+    {
+     "hot": true,
+     "title": {
+      "ko": "해무기 첫 등장",
+      "ja": "ナマコブシ初登場",
+      "en": "Pyukumuku debut",
+      "zh-Hant": "拳海參首次登場",
+      "zh-Hans": "拳海参首次登场",
+      "fr": "Concombaffe arrive",
+      "de": "Gufa-Debüt",
+      "es": "Debut de Pyukumuku",
+      "it": "Debutta Pyukumuku"
+     },
+     "sub": {
+      "ko": "3성 레이드 · 패스",
+      "ja": "★3レイド・パス",
+      "en": "3-star raids · Pass",
+      "zh-Hant": "三星團體戰・通行證",
+      "zh-Hans": "三星团体战・通行证",
+      "fr": "Raids 3★ · Passe",
+      "de": "3-Sterne-Raids · Pass",
+      "es": "Incursiones 3★ · Pase",
+      "it": "Raid 3★ · Biglietto"
+     }
+    },
+    {
+     "title": {
+      "ko": "레이드 XP 2배",
+      "ja": "レイドXP2倍",
+      "en": "2× raid XP",
+      "zh-Hant": "團體戰XP 2倍",
+      "zh-Hans": "团体战XP 2倍",
+      "fr": "PX de Raid ×2",
+      "de": "2× Raid-EP",
+      "es": "2× PX de incursión",
+      "it": "2× PE dai raid"
+     },
+     "sub": {
+      "ko": "패스 랭크 10",
+      "ja": "パス ランク10",
+      "en": "Pass rank 10",
+      "zh-Hant": "通行證 等級10",
+      "zh-Hans": "通行证 等级10",
+      "fr": "Passe rang 10",
+      "de": "Pass Rang 10",
+      "es": "Pase rango 10",
+      "it": "Biglietto grado 10"
+     }
+    },
+    {
+     "title": {
+      "ko": "메가 에너지 5배",
+      "ja": "メガエナジー5倍",
+      "en": "5× Mega Energy",
+      "zh-Hant": "超級能量5倍",
+      "zh-Hans": "超级能量5倍",
+      "fr": "Méga-Énergie ×5",
+      "de": "5× Mega-Energie",
+      "es": "5× Megaenergía",
+      "it": "5× Megaenergia"
+     },
+     "sub": {
+      "ko": "패스 랭크 20 · 야돈 파트너",
+      "ja": "パス ランク20・ヤドン相棒",
+      "en": "Pass rank 20 · Slowpoke buddy",
+      "zh-Hant": "通行證 等級20・呆呆獸夥伴",
+      "zh-Hans": "通行证 等级20・呆呆兽伙伴",
+      "fr": "Passe rang 20 · copain Ramoloss",
+      "de": "Pass Rang 20 · Flegmon-Kumpel",
+      "es": "Pase rango 20 · compañero Slowpoke",
+      "it": "Biglietto grado 20 · compagno Slowpoke"
+     }
+    }
+   ],
+   "todo": [
+    {
+     "text": {
+      "ko": "해무기 레이드·패스로 잡기",
+      "ja": "ナマコブシをレイド・パスでゲット",
+      "en": "Catch Pyukumuku in raids or the Pass",
+      "zh-Hant": "在團體戰・通行證捕捉拳海參",
+      "zh-Hans": "在团体战・通行证捕捉拳海参",
+      "fr": "Attraper Concombaffe (raids ou Passe)",
+      "de": "Gufa in Raids oder im Pass fangen",
+      "es": "Atrapar a Pyukumuku en incursiones o el Pase",
+      "it": "Catturare Pyukumuku nei raid o nel Biglietto"
+     },
+     "until": "2026-12-07 20:00"
+    },
+    {
+     "text": {
+      "ko": "패스 보상 받기",
+      "ja": "パスの報酬を受け取る",
+      "en": "Claim Pass rewards",
+      "zh-Hant": "領取通行證獎勵",
+      "zh-Hans": "领取通行证奖励",
+      "fr": "Récupérer les récompenses du Passe",
+      "de": "Pass-Belohnungen abholen",
+      "es": "Recoger las recompensas del Pase",
+      "it": "Riscattare i premi del Biglietto"
+     },
+     "until": "2026-12-09 20:00"
+    }
+   ],
    "bonuses": [
     {
      "code": "custom",
@@ -5210,6 +5437,202 @@
     "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
     "https://pokemongohub.net/post/event/pokemon-go-december-2026-events/"
    ],
+   "spawnGroups": [
+    {
+     "kind": "wild",
+     "mons": [
+      {
+       "dex": 4,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 396,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 810,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 359,
+       "formId": "normal",
+       "shiny": true,
+       "rare": true
+      },
+      {
+       "dex": 443,
+       "formId": "normal",
+       "shiny": true,
+       "rare": true
+      }
+     ]
+    },
+    {
+     "kind": "raid",
+     "tier": "1",
+     "mons": [
+      {
+       "dex": 371,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 725,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 996,
+       "formId": "normal",
+       "shiny": true
+      }
+     ]
+    },
+    {
+     "kind": "raid",
+     "tier": "3",
+     "mons": [
+      {
+       "dex": 26,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 445,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 812,
+       "formId": "normal",
+       "shiny": true
+      }
+     ]
+    },
+    {
+     "kind": "research",
+     "reward": {
+      "ko": "보상: 이상한사탕 (모든 트레이너)",
+      "ja": "報酬：ふしぎなアメ（全トレーナー）",
+      "en": "Reward: Rare Candy (all Trainers)",
+      "zh-Hant": "獎勵：神奇糖果（所有訓練家）",
+      "zh-Hans": "奖励：神奇糖果（所有训练家）",
+      "fr": "Récompense : Super Bonbon (tous)",
+      "de": "Belohnung: Sonderbonbon (alle)",
+      "es": "Recompensa: Caramelo Raro (todos)",
+      "it": "Premio: Caramella Rara (tutti)"
+     },
+     "mons": []
+    }
+   ],
+   "tiles": [
+    {
+     "hot": true,
+     "title": {
+      "ko": "켈리몬↑",
+      "ja": "カクレオン↑",
+      "en": "More Kecleon",
+      "zh-Hant": "變隱龍↑",
+      "zh-Hans": "变隐龙↑",
+      "fr": "Plus de Kecleon",
+      "de": "Mehr Kecleon",
+      "es": "Más Kecleon",
+      "it": "Più Kecleon"
+     },
+     "sub": {
+      "ko": "포켓스톱에서",
+      "ja": "ポケストップで",
+      "en": "at PokéStops",
+      "zh-Hant": "在寶可補給站",
+      "zh-Hans": "在宝可补给站",
+      "fr": "aux PokéStops",
+      "de": "an PokéStops",
+      "es": "en Poképaradas",
+      "it": "ai Pokéstop"
+     }
+    },
+    {
+     "title": {
+      "ko": "사탕 2배",
+      "ja": "アメ2倍",
+      "en": "2× Candy",
+      "zh-Hant": "糖果2倍",
+      "zh-Hans": "糖果2倍",
+      "fr": "Bonbons ×2",
+      "de": "2× Bonbons",
+      "es": "2× Caramelos",
+      "it": "2× caramelle"
+     },
+     "sub": {
+      "ko": "패스 랭크 10 · 커뮤니티 데이와 안 겹침",
+      "ja": "パス ランク10・コミュデイと重複なし",
+      "en": "Pass rank 10 · not with Community Day",
+      "zh-Hant": "通行證 等級10・不與社群日疊加",
+      "zh-Hans": "通行证 等级10・不与社区日叠加",
+      "fr": "Passe rang 10 · non cumulable JC",
+      "de": "Pass Rang 10 · nicht mit Community Day",
+      "es": "Pase rango 10 · no con Día de la Comunidad",
+      "it": "Biglietto grado 10 · non con il Community Day"
+     }
+    },
+    {
+     "title": {
+      "ko": "레이드 +3,000XP",
+      "ja": "レイド +3,000XP",
+      "en": "+3,000 raid XP",
+      "zh-Hant": "團體戰 +3,000XP",
+      "zh-Hans": "团体战 +3,000XP",
+      "fr": "Raid +3 000 PX",
+      "de": "Raid +3.000 EP",
+      "es": "Incursión +3000 PX",
+      "it": "Raid +3.000 PE"
+     },
+     "sub": {
+      "ko": "패스 랭크 20",
+      "ja": "パス ランク20",
+      "en": "Pass rank 20",
+      "zh-Hant": "通行證 等級20",
+      "zh-Hans": "通行证 等级20",
+      "fr": "Passe rang 20",
+      "de": "Pass Rang 20",
+      "es": "Pase rango 20",
+      "it": "Biglietto grado 20"
+     }
+    }
+   ],
+   "todo": [
+    {
+     "text": {
+      "ko": "전설 레이드 (스페셜 배경은 이벤트 기간만)",
+      "ja": "伝説レイド（スペシャル背景はイベント中のみ）",
+      "en": "Legendary raids (Special Backgrounds during the event only)",
+      "zh-Hant": "傳說團體戰（特別背景僅限活動期間）",
+      "zh-Hans": "传说团体战（特别背景仅限活动期间）",
+      "fr": "Raids légendaires (Fonds spéciaux pendant l’évènement)",
+      "de": "Legendäre Raids (Spezialhintergründe nur im Event)",
+      "es": "Incursiones legendarias (fondos especiales solo en el evento)",
+      "it": "Raid leggendari (sfondi speciali solo durante l’evento)"
+     },
+     "until": "2026-12-14 20:00"
+    },
+    {
+     "text": {
+      "ko": "패스 랭크 10 찍기 · 사탕 2배",
+      "ja": "パス ランク10・アメ2倍",
+      "en": "Reach Pass rank 10 · 2× Candy",
+      "zh-Hant": "通行證衝到等級10・糖果2倍",
+      "zh-Hans": "通行证冲到等级10・糖果2倍",
+      "fr": "Atteindre le rang 10 · Bonbons ×2",
+      "de": "Pass-Rang 10 · 2× Bonbons",
+      "es": "Llegar al rango 10 · 2× Caramelos",
+      "it": "Arrivare al grado 10 · 2× caramelle"
+     },
+     "until": "2026-12-14 20:00"
+    }
+   ],
    "bonuses": [
     {
      "code": "custom",
@@ -5854,6 +6277,212 @@
     "https://pokemongo.com/news/community-day-december-2026",
     "https://leekduck.com/events/december-communityday2026/",
     "https://pokemongohub.net/post/event/pokemon-go-december-2026-events/"
+   ],
+   "spawnGroups": [
+    {
+     "kind": "wild",
+     "day": "2026-12-12",
+     "mons": [
+      {
+       "dex": 37,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 37,
+       "formId": "alola",
+       "shiny": true
+      },
+      {
+       "dex": 810,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 813,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 915,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 957,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 393,
+       "formId": "normal",
+       "shiny": true,
+       "rare": true
+      }
+     ]
+    },
+    {
+     "kind": "wild",
+     "day": "2026-12-13",
+     "mons": [
+      {
+       "dex": 570,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 624,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 816,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 827,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 996,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 443,
+       "formId": "normal",
+       "shiny": true,
+       "rare": true
+      },
+      {
+       "dex": 633,
+       "formId": "normal",
+       "shiny": true,
+       "rare": true
+      }
+     ]
+    }
+   ],
+   "tiles": [
+    {
+     "hot": true,
+     "title": {
+      "ko": "포획 2배",
+      "ja": "捕獲2倍",
+      "en": "2× catch",
+      "zh-Hant": "捕捉2倍",
+      "zh-Hans": "捕捉2倍",
+      "fr": "Capture ×2",
+      "de": "2× Fang",
+      "es": "2× captura",
+      "it": "2× cattura"
+     },
+     "sub": {
+      "ko": "XP · 별의모래 · 사탕",
+      "ja": "XP・ほしのすな・アメ",
+      "en": "XP · Stardust · Candy",
+      "zh-Hant": "XP・星星沙子・糖果",
+      "zh-Hans": "XP・星星沙子・糖果",
+      "fr": "PX · Poussière · Bonbons",
+      "de": "EP · Sternenstaub · Bonbons",
+      "es": "PX · Polvos · Caramelos",
+      "it": "PE · polvere · caramelle"
+     }
+    },
+    {
+     "title": {
+      "ko": "사탕XL 2배",
+      "ja": "アメXL2倍",
+      "en": "2× Candy XL",
+      "zh-Hant": "糖果XL 2倍",
+      "zh-Hans": "糖果XL 2倍",
+      "fr": "Bonbons L ×2",
+      "de": "2× Bonbons XL",
+      "es": "2× Caramelos ++",
+      "it": "2× Caramelle L"
+     },
+     "sub": {
+      "ko": "Lv.31 이상",
+      "ja": "TL31以上",
+      "en": "Lv. 31+",
+      "zh-Hant": "31級以上",
+      "zh-Hans": "31级以上",
+      "fr": "niv. 31+",
+      "de": "ab Lv. 31",
+      "es": "nivel 31+",
+      "it": "liv. 31+"
+     }
+    },
+    {
+     "title": {
+      "ko": "부화 거리 1/2",
+      "ja": "ふか距離1/2",
+      "en": "½ hatch distance",
+      "zh-Hant": "孵化距離1/2",
+      "zh-Hans": "孵化距离1/2",
+      "fr": "Éclosion ½",
+      "de": "½ Brutdistanz",
+      "es": "½ eclosión",
+      "it": "½ schiusa"
+     },
+     "sub": {
+      "ko": "향로 3시간 · 루어 1시간",
+      "ja": "おこう3時間・ルアー1時間",
+      "en": "Incense 3 h · Lure 1 h",
+      "zh-Hant": "薰香3小時・誘餌1小時",
+      "zh-Hans": "薰香3小时・诱饵1小时",
+      "fr": "Encens 3 h · Leurre 1 h",
+      "de": "Rauch 3 Std. · Lockmodul 1 Std.",
+      "es": "Incienso 3 h · Cebo 1 h",
+      "it": "Aroma 3 h · Esca 1 h"
+     }
+    }
+   ],
+   "todo": [
+    {
+     "text": {
+      "ko": "향로·루어 켜고 많이 잡기",
+      "ja": "おこう・ルアーを使ってたくさん捕まえる",
+      "en": "Use Incense and Lures, catch a lot",
+      "zh-Hant": "使用薰香・誘餌大量捕捉",
+      "zh-Hans": "使用薰香・诱饵大量捕捉",
+      "fr": "Encens et Leurres, attraper un max",
+      "de": "Rauch und Lockmodule nutzen, viel fangen",
+      "es": "Usa Incienso y Cebos, atrapa mucho",
+      "it": "Usa Aroma ed Esche, cattura tanto"
+     },
+     "until": "17:00"
+    },
+    {
+     "text": {
+      "ko": "특별한 교환 하루 2번 · 교환 별의모래 50%↓",
+      "ja": "特別な交換1日2回・交換のほしのすな50%減",
+      "en": "2 Special Trades a day · 50% less trade Stardust",
+      "zh-Hant": "特別交換每天2次・交換星星沙子減50%",
+      "zh-Hans": "特别交换每天2次・交换星星沙子减50%",
+      "fr": "2 Échanges spéciaux/jour · Poussière −50 %",
+      "de": "2 Spezialtausche/Tag · 50 % weniger Sternenstaub",
+      "es": "2 intercambios especiales/día · −50 % polvos",
+      "it": "2 scambi speciali al giorno · −50% polvere"
+     },
+     "until": "2026-12-13 21:00"
+    },
+    {
+     "text": {
+      "ko": "진화해서 특별한 기술 받기",
+      "ja": "進化して特別なわざを覚える",
+      "en": "Evolve for the exclusive moves",
+      "zh-Hant": "進化學會特別招式",
+      "zh-Hans": "进化学会特别招式",
+      "fr": "Évoluer pour les attaques exclusives",
+      "de": "Entwickeln für Spezialattacken",
+      "es": "Evolucionar para los ataques exclusivos",
+      "it": "Evolvi per le mosse esclusive"
+     },
+     "until": "2026-12-13 21:00"
+    }
    ],
    "bonuses": [
     {
