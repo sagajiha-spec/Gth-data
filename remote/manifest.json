@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "publishedAt": "2026-11-30T02:24:44Z",
+ "publishedAt": "2026-11-30T05:29:30Z",
  "minAppVersion": "1.0.0",
  "files": [
   {
@@ -15,8 +15,8 @@
   },
   {
    "path": "config.json",
-   "version": 10,
-   "sha256": "fc85aa1ec22f54f233339a77fa5c972878f05b11b51adc5500bf1acabf1c16d4"
+   "version": 11,
+   "sha256": "465598450656d6012862ad05f61cf221ed10631361fd7f75deb7e89a419f1dcc"
   },
   {
    "path": "footnotes_remote.json",
