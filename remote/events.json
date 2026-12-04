@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "updatedAt": "2026-12-03T09:26:02Z",
+ "updatedAt": "2026-12-04T01:54:06Z",
  "_comment": "자동 생성 파일 — 직접 고치지 말고 schedule/events.json·raids.json을 고친 뒤 tools/build_schedule.py 실행. title은 9개 언어, label은 종류 이름.",
  "events": [
   {
@@ -1952,98 +1952,6 @@
      }
     }
    ]
-  },
-  {
-   "id": "go_battle_thursday-2026-11-19",
-   "category": "weekly",
-   "region": "global",
-   "timeMode": "local",
-   "start": "2026-11-19T00:00:00",
-   "end": "2026-11-19T23:59:00",
-   "title": {
-    "ko": "GO배틀리그 썰스데이",
-    "ja": "GOバトルリーグデイ",
-    "en": "GO Battle Thursday",
-    "zh-Hant": "週四：GO對戰",
-    "zh-Hans": "周四：GO对战",
-    "fr": "Jeudi Combat GO",
-    "de": "GO-Kampf-Donnerstag",
-    "es": "Jueves de Combates GO",
-    "it": "Giovedì delle Lotte GO"
-   },
-   "label": {
-    "ko": "요일 보너스",
-    "ja": "曜日ボーナス",
-    "en": "Daily Discovery",
-    "zh-Hant": "每日加成",
-    "zh-Hans": "每日加成",
-    "fr": "Découverte du jour",
-    "de": "Tagesentdeckung",
-    "es": "Descubrimiento diario",
-    "it": "Scoperta del giorno"
-   },
-   "summary": {},
-   "priority": [],
-   "pokemonRefs": [],
-   "sourceUrl": "https://pokemongo.com/news",
-   "footnoteIds": [],
-   "alarmPresetsMin": [
-    0
-   ],
-   "sources": [
-    "https://pokemongo.com/en/news/go-battle-league-daydream-destinations",
-    "https://leekduck.com/events/season-24-twilight-trails/",
-    "https://leekduck.com/events/season-23-forever-forward/",
-    "https://leekduck.com/events/season-22-memories-in-motion/",
-    "https://leekduck.com/events/max-mondays-2026-11-23/",
-    "https://leekduck.com/events/raidhour20261125/",
-    "https://leekduck.com/events/pokemonspotlighthour2026-11-26/",
-    "https://leekduck.com/events/pokemonspotlighthour2026-06-18/",
-    "https://pokemongohub.net/post/guide/max-monday-schedule/",
-    "https://pokemongohub.net/post/pvp/go-battle-league-twilight-trails-schedule-cups-events/",
-    "https://pokemongohub.net/post/news/pokemon-go-showcase-rewards-buffed/",
-    "https://pokemongohub.net/post/article/introducing-a-new-pokemon-go-feature-pokestop-showcases/",
-    "https://pokemongo.com/news/seasons--twilight-trails",
-    "https://pokemongo.com/news/go-battle-league-twilight-trails",
-    "https://pokemongo.com/ko/news/choose-your-path-forever-forward-2026",
-    "https://pokemongo.com/news/dynamax-max-mondays",
-    "https://pokemongo.com/news/pokestop-showcase-new-feature",
-    "https://www.dexerto.com/pokemon/pokemon-go-daily-discoveries-schedule-3328489/",
-    "https://dexerto.com/pokemon/what-are-pokestop-showcases-in-pokemon-go-2201728",
-    "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9Stop_Showcase",
-    "https://nintendowire.com/guides/pokemon-go/showcase-tuesday-for-november-17th-2026/",
-    "https://www.techtimes.com/articles/318216/20260611/pokemon-go-spotlight-hour-moves-thursdays-full-schedule-through-august-revealed.htm",
-    "https://leekduck.com/posts/crowned-energy-resource-zacian-zamazenta/",
-    "https://pokemongohub.net/post/news/zacian-and-zamazenta-debut-at-pokemon-go-fest-with-crowned-sword-crown-shield-energy/",
-    "https://pokemongo.com/news/crowned-energy-resource-zacian-zamazenta",
-    "https://bulbapedia.bulbagarden.net/wiki/Zacian_(GO)",
-    "https://bulbapedia.bulbagarden.net/wiki/Behemoth_Bash_(move)",
-    "https://leekduck.com/events/kyurem-fusion-raid-day/",
-    "https://pokemongo.com/news/kyurem-fusion-raid-day-2026",
-    "https://bulbapedia.bulbagarden.net/wiki/Kyurem_(GO)",
-    "https://leekduck.com/events/pokemon-fusions-debut-during-go-fest/",
-    "https://pokemongohub.net/post/guide/go-hub-guide-to-fusions-in-pokemon-go/",
-    "https://pokemongo.com/news/necrozma-fusion-raid-day-2024",
-    "https://bulbapedia.bulbagarden.net/wiki/Necrozma_(GO)",
-    "https://pokemongohub.net/post/guide/gigantamax-raids-in-pokemon-go-a-complete-guide/",
-    "https://bulbapedia.bulbagarden.net/wiki/Max_Move_(GO)",
-    "https://bulbapedia.bulbagarden.net/wiki/Gigantamax_(GO)",
-    "https://www.dittobase.com/pokemon-go/moves/g-max-wildfire",
-    "https://raw.githubusercontent.com/PokeMiners/game_masters/master/latest/latest.json",
-    "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Texts/Latest%20APK/JSON/i18n_korean.json"
-   ],
-   "about": {
-    "ko": "매주 목요일 하루 종일(현지). GO 배틀리그 승리 보상 별의모래가 최대 4배(세트 완료 보상 제외), 하루 세트 제한이 5세트에서 10세트(최대 50판)로 늘어나요.",
-    "ja": "毎週木曜の終日（現地）。GOバトルリーグの勝利報酬のほしのすなが最大4倍（セット完了報酬を除く）、1日のセット上限が5から10セット（最大50戦）に増えます。",
-    "en": "Every Thursday, all day (local). Up to 4× Stardust from GO Battle League win rewards (excluding set-completion rewards), and the daily limit rises from 5 to 10 sets (up to 50 battles).",
-    "zh-Hant": "每週四全天（當地）。GO對戰聯盟勝利獎勵的星星沙子最多4倍（不含完成一組的獎勵），每日組數上限從5組增至10組（最多50場）。",
-    "zh-Hans": "每周四全天（当地）。GO对战联盟胜利奖励的星星沙子最多4倍（不含完成一组的奖励），每日组数上限从5组增至10组（最多50场）。",
-    "fr": "Chaque jeudi, toute la journée (heure locale). Jusqu'à 4× plus de Poussière Étoile en récompense de victoire en Ligue de Combat GO (hors récompense de fin de série), et la limite passe de 5 à 10 séries par jour (50 combats max.).",
-    "de": "Jeden Donnerstag, ganztägig (Ortszeit). Bis zu 4× Sternenstaub als Siegbelohnung in der GO-Kampfliga (ohne Belohnung für abgeschlossene Sätze), und das Tageslimit steigt von 5 auf 10 Sätze (bis zu 50 Kämpfe).",
-    "es": "Cada jueves, todo el día (hora local). Hasta 4× polvos estelares en las recompensas por victoria de la Liga de Combates GO (sin contar la recompensa por completar la serie), y el límite diario sube de 5 a 10 series (hasta 50 combates).",
-    "it": "Ogni giovedì, tutto il giorno (ora locale). Fino a 4× polvere di stelle come premio per le vittorie nella Lega Lotte GO (esclusi i premi di fine serie), e il limite giornaliero sale da 5 a 10 serie (fino a 50 lotte)."
-   },
-   "weekly": "thu"
   },
   {
    "id": "spotlight_hour-2026-11-19-grookey",
@@ -6027,6 +5935,115 @@
    "weekly": "thu"
   },
   {
+   "id": "event-2026-12-10-pikachu",
+   "category": "event",
+   "region": "overseas",
+   "timeMode": "fixed_tz",
+   "start": "2026-12-10T10:00:00",
+   "end": "2026-12-20T20:00:00",
+   "title": {
+    "ko": "Pikachu's Indonesia Journey: 2026",
+    "ja": "Pikachu's Indonesia Journey: 2026",
+    "en": "Pikachu's Indonesia Journey: 2026",
+    "zh-Hant": "Pikachu's Indonesia Journey: 2026",
+    "zh-Hans": "Pikachu's Indonesia Journey: 2026",
+    "fr": "Pikachu's Indonesia Journey: 2026",
+    "de": "Pikachu's Indonesia Journey: 2026",
+    "es": "Pikachu's Indonesia Journey: 2026",
+    "it": "Pikachu's Indonesia Journey: 2026"
+   },
+   "label": {
+    "ko": "이벤트",
+    "ja": "イベント",
+    "en": "Event",
+    "zh-Hant": "活動",
+    "zh-Hans": "活动",
+    "fr": "Évènement",
+    "de": "Event",
+    "es": "Evento",
+    "it": "Evento"
+   },
+   "summary": {},
+   "priority": [],
+   "pokemonRefs": [
+    {
+     "dex": 25,
+     "formId": "normal"
+    },
+    {
+     "dex": 133,
+     "formId": "normal"
+    },
+    {
+     "dex": 1,
+     "formId": "normal"
+    },
+    {
+     "dex": 4,
+     "formId": "normal"
+    },
+    {
+     "dex": 7,
+     "formId": "normal"
+    },
+    {
+     "dex": 39,
+     "formId": "normal"
+    },
+    {
+     "dex": 43,
+     "formId": "normal"
+    },
+    {
+     "dex": 54,
+     "formId": "normal"
+    },
+    {
+     "dex": 143,
+     "formId": "normal"
+    },
+    {
+     "dex": 147,
+     "formId": "normal"
+    },
+    {
+     "dex": 59,
+     "formId": "normal"
+    },
+    {
+     "dex": 103,
+     "formId": "normal"
+    },
+    {
+     "dex": 130,
+     "formId": "normal"
+    }
+   ],
+   "sourceUrl": "https://pokemongo.com/news",
+   "footnoteIds": [],
+   "alarmPresetsMin": [
+    60,
+    0
+   ],
+   "sources": [
+    "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+    "https://pokemongohub.net/post/event/pikachus-indonesia-journey-2026/"
+   ],
+   "about": {
+    "ko": "인도네시아에서만 열리는 이벤트(12/10 ~ 12/20 매일 10:00~20:00 인도네시아 시각). 바틱 셔츠를 입은 피카츄 등이 야생에 나오고, 피카츄·이브이를 잡으면 사탕 3배. 자카르타 Central Park Mall 현장에서는 바틱 셔츠 피카츄 레이드도 있어요. 시간제한 리서치는 2027/1/3 23:59까지.",
+    "ja": "インドネシア限定のイベント（12/10〜12/20 毎日10:00〜20:00 インドネシア時間）。バティックシャツを着たピカチュウなどが野生に出現し、ピカチュウ・イーブイを捕まえるとアメ3倍。ジャカルタのCentral Park Mall会場ではバティックシャツのピカチュウのレイドも。タイムチャレンジは2027/1/3 23:59まで。",
+    "en": "Indonesia-only event (Dec 10–20, daily 10:00–20:00 Indonesia time). Pikachu wearing a batik shirt and more appear in the wild; 3× Candy for catching Pikachu or Eevee. On-site at Central Park Mall, Jakarta, there are also raids with Pikachu wearing a batik shirt. Timed Research until Jan 3, 2027, 23:59.",
+    "zh-Hant": "僅在印尼舉辦的活動（12/10～12/20 每天10:00～20:00 印尼時間）。穿著蠟染襯衫的皮卡丘等會在野外出現，捕捉皮卡丘・伊布糖果3倍。雅加達Central Park Mall現場還有穿著蠟染襯衫的皮卡丘團體戰。限時調查至2027/1/3 23:59。",
+    "zh-Hans": "仅在印尼举办的活动（12/10～12/20 每天10:00～20:00 印尼时间）。穿着蜡染衬衫的皮卡丘等会在野外出现，捕捉皮卡丘・伊布糖果3倍。雅加达Central Park Mall现场还有穿着蜡染衬衫的皮卡丘团体战。限时调查至2027/1/3 23:59。",
+    "fr": "Évènement uniquement en Indonésie (du 10 au 20/12, tous les jours 10 h–20 h, heure d’Indonésie). Pikachu en chemise batik et d’autres apparaissent à l’état sauvage ; Bonbons ×3 en capturant Pikachu ou Évoli. Sur place au Central Park Mall de Jakarta, raids avec Pikachu en chemise batik. Étude ponctuelle jusqu’au 03/01/2027 23 h 59.",
+    "de": "Event nur in Indonesien (10.–20. Dez., täglich 10–20 Uhr indonesischer Zeit). Pikachu mit Batikhemd und weitere erscheinen in der Wildnis; 3× Bonbons für das Fangen von Pikachu oder Evoli. Vor Ort im Central Park Mall in Jakarta gibt es außerdem Raids mit Pikachu mit Batikhemd. Befristete Forschung bis 3. Jan. 2027, 23:59.",
+    "es": "Evento solo en Indonesia (10–20 dic., cada día 10:00–20:00 hora de Indonesia). Pikachu con camisa batik y otros aparecen en estado salvaje; Caramelos ×3 al atrapar a Pikachu o Eevee. En el Central Park Mall de Yakarta también hay incursiones con Pikachu con camisa batik. Investigación temporal hasta el 3 ene. 2027, 23:59.",
+    "it": "Evento solo in Indonesia (10–20 dic., ogni giorno 10:00–20:00 ora indonesiana). Pikachu con camicia batik e altri compaiono allo stato selvatico; Caramelle ×3 catturando Pikachu o Eevee. Sul posto al Central Park Mall di Giacarta ci sono anche raid con Pikachu con camicia batik. Ricerca a tempo fino al 3 gen. 2027, 23:59."
+   },
+   "tz": "Asia/Jakarta",
+   "countryCode": "ID"
+  },
+  {
    "id": "spotlight_hour-2026-12-10-starly",
    "category": "spotlight_hour",
    "region": "global",
@@ -7422,6 +7439,219 @@
    }
   },
   {
+   "id": "event-2026-12-22-rolycoly",
+   "category": "event",
+   "region": "global",
+   "timeMode": "local",
+   "start": "2026-12-22T10:00:00",
+   "end": "2026-12-28T20:00:00",
+   "title": {
+    "ko": "윈터 이벤트",
+    "ja": "ウィンターイベント",
+    "en": "Winter Holiday",
+    "zh-Hant": "冬日假期",
+    "zh-Hans": "冬日假期",
+    "fr": "Fêtes d’hiver",
+    "de": "Winter-Feiertage",
+    "es": "Fiestas invernales",
+    "it": "Feste invernali"
+   },
+   "label": {
+    "ko": "이벤트",
+    "ja": "イベント",
+    "en": "Event",
+    "zh-Hant": "活動",
+    "zh-Hans": "活动",
+    "fr": "Évènement",
+    "de": "Event",
+    "es": "Evento",
+    "it": "Evento"
+   },
+   "summary": {},
+   "priority": [],
+   "pokemonRefs": [
+    {
+     "dex": 837,
+     "formId": "normal"
+    },
+    {
+     "dex": 225,
+     "formId": "normal"
+    },
+    {
+     "dex": 582,
+     "formId": "normal"
+    },
+    {
+     "dex": 615,
+     "formId": "normal"
+    },
+    {
+     "dex": 114,
+     "formId": "normal"
+    },
+    {
+     "dex": 194,
+     "formId": "paldea"
+    },
+    {
+     "dex": 702,
+     "formId": "normal"
+    },
+    {
+     "dex": 831,
+     "formId": "normal"
+    },
+    {
+     "dex": 185,
+     "formId": "normal"
+    },
+    {
+     "dex": 465,
+     "formId": "normal"
+    },
+    {
+     "dex": 737,
+     "formId": "normal"
+    },
+    {
+     "dex": 980,
+     "formId": "normal"
+    },
+    {
+     "dex": 220,
+     "formId": "normal"
+    },
+    {
+     "dex": 974,
+     "formId": "normal"
+    }
+   ],
+   "sourceUrl": "https://pokemongo.com/news",
+   "footnoteIds": [],
+   "alarmPresetsMin": [
+    60,
+    0
+   ],
+   "sources": [
+    "https://pokemongo.com/news/winter-holiday-2026",
+    "https://pokemongo.com/ko/news/winter-holiday-2026",
+    "https://leekduck.com/events/winter-holiday-2026/"
+   ],
+   "about": {
+    "ko": "연말 옷을 입은 덩쿠리·덩쿠림보·우파(팔데아의 모습)·토오 첫 등장, 이로치 탄동 첫 등장(12/22 10:00 ~ 12/28 20:00 현지). 메가얼음귀신이 슈퍼 맥스 레벨까지 오르고 새 차지 기술 냉동빔+를 써요. GO 패스: 랭크 1부터 알 부화 거리 1/2, 랭크 20부터 레이드 XP 1.5배(디럭스는 선물 열 때 별의모래 2배, 레이드 패스 하루 1장 더). 12/26 0:00 ~ 12/28 20:00 GO 포인트 하루 제한 없음.",
+    "ja": "冬の衣装のモンジャラ・モジャンボ・ウパー（パルデアのすがた）・ドオーが初登場、色違いタンドンも初登場（12/22 10:00〜12/28 20:00 現地）。メガオニゴーリがスーパーマックスレベルまで上がり、新しいスペシャルわざ「れいとうビーム+」を使えます。GOパス：ランク1からタマゴ孵化距離1/2、ランク20からレイドXP1.5倍（デラックスはギフト開封でほしのすな2倍、レイドパスが1日1枚追加）。12/26 0:00〜12/28 20:00はGOポイントの1日上限なし。",
+    "en": "Tangela, Tangrowth, Paldean Wooper and Clodsire debut in winter attire, and Shiny Rolycoly debuts (Dec 22, 10:00 – Dec 28, 20:00 local). Mega Glalie can reach Super Max Level and learns the new Charged Attack Ice Beam+. GO Pass: 1/2 Egg hatch distance from Rank 1, 1.5× Raid XP from Rank 20 (Deluxe: 2× Stardust from Gifts, one extra Raid Pass per day). No daily GO Point limit Dec 26, 0:00 – Dec 28, 20:00.",
+    "zh-Hant": "穿著冬季服裝的蔓藤怪・巨蔓藤・烏波（帕底亞的樣子）・土王首次登場，色違小炭仔也首次登場（12/22 10:00～12/28 20:00 當地）。超級冰鬼護可達到超級極限等級，並學會新特殊招式冰凍光束+。GO Pass：等級1起孵蛋距離1/2，等級20起團體戰XP1.5倍（豪華版：打開禮物星星沙子2倍、每天多1張團體戰通行證）。12/26 0:00～12/28 20:00 GO點數無每日上限。",
+    "zh-Hans": "穿着冬季服装的蔓藤怪・巨蔓藤・乌波（帕底亚的样子）・土王首次登场，异色小炭仔也首次登场（12/22 10:00～12/28 20:00 当地）。超级冰鬼护可达到超级极限等级，并学会新特殊招式冰冻光束+。GO Pass：等级1起孵蛋距离1/2，等级20起团体战XP1.5倍（豪华版：打开礼物星星沙子2倍、每天多1张团体战通行证）。12/26 0:00～12/28 20:00 GO点数无每日上限。",
+    "fr": "Saquedeneu, Bouldeneu, Axoloto de Paldea et Terraiste font leurs débuts en tenue d’hiver, et Charbi chromatique fait ses débuts (du 22/12 10 h au 28/12 20 h, heure locale). Méga-Oniglali peut atteindre le niveau Super Max et apprend la nouvelle attaque chargée Laser Glace+. Passe GO : distance d’éclosion ÷2 dès le rang 1, XP de raid ×1,5 dès le rang 20 (Deluxe : Poussière Étoile ×2 en ouvrant les Cadeaux, un Passe de Raid de plus par jour). Pas de limite quotidienne de Points GO du 26/12 0 h au 28/12 20 h.",
+    "de": "Tangela, Tangoloss, Paldea-Felino und Suelord in Winterkleidung haben ihr Debüt, ebenso Shiny-Klonkett (22. Dez. 10:00 – 28. Dez. 20:00 Ortszeit). Mega-Firnontor kann Super-Max-Level erreichen und lernt die neue Lade-Attacke Eisstrahl+. GO-Pass: ab Rang 1 halbe Schlüpfdistanz, ab Rang 20 1,5× Raid-EP (Deluxe: 2× Sternenstaub aus Geschenken, ein zusätzlicher Raid-Pass pro Tag). Kein tägliches GO-Punkte-Limit vom 26. Dez. 0:00 bis 28. Dez. 20:00.",
+    "es": "Tangela, Tangrowth, Wooper de Paldea y Clodsire debutan con atuendo invernal, y debuta Rolycoly variocolor (22 dic. 10:00 – 28 dic. 20:00, hora local). Mega-Glalie puede alcanzar el nivel Súper Máx. y aprende el nuevo ataque cargado Rayo Hielo+. Pase de GO: distancia de eclosión 1/2 desde el rango 1, PX de incursión ×1,5 desde el rango 20 (Deluxe: Polvos Estelares ×2 al abrir Regalos, un Pase de Incursión más al día). Sin límite diario de Puntos GO del 26 dic. 0:00 al 28 dic. 20:00.",
+    "it": "Tangela, Tangrowth, Wooper di Paldea e Clodsire debuttano in abiti invernali, e debutta Rolycoly cromatico (22 dic. 10:00 – 28 dic. 20:00 ora locale). Mega-Glalie può arrivare al livello Super Max e impara la nuova mossa caricata Geloraggio+. Biglietto GO: distanza di schiusa 1/2 dal grado 1, PE dai raid ×1,5 dal grado 20 (Deluxe: Polvere di stelle ×2 aprendo i Pacchi, un Pass per raid in più al giorno). Nessun limite giornaliero di Punti GO dal 26 dic. 0:00 al 28 dic. 20:00."
+   },
+   "detailSources": [
+    "https://pokemongo.com/news/winter-holiday-2026",
+    "https://leekduck.com/events/winter-holiday-2026/"
+   ],
+   "spawnGroups": [
+    {
+     "kind": "wild",
+     "mons": [
+      {
+       "dex": 225,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 582,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 615,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 114,
+       "formId": "normal"
+      },
+      {
+       "dex": 194,
+       "formId": "paldea"
+      }
+     ]
+    },
+    {
+     "kind": "raid",
+     "tier": "1",
+     "mons": [
+      {
+       "dex": 702,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 831,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 837,
+       "formId": "normal",
+       "shiny": true
+      }
+     ]
+    },
+    {
+     "kind": "raid",
+     "tier": "3",
+     "mons": [
+      {
+       "dex": 185,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 465,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 737,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 980,
+       "formId": "normal",
+       "shiny": true
+      }
+     ]
+    },
+    {
+     "kind": "research",
+     "mons": [
+      {
+       "dex": 220,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 225,
+       "formId": "normal",
+       "shiny": true
+      },
+      {
+       "dex": 974,
+       "formId": "normal",
+       "shiny": true
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "raid_battles-2026-12-23-5-249",
    "category": "raid_battles",
    "region": "global",
@@ -7757,22 +7987,22 @@
    ]
   },
   {
-   "id": "event-2026-12-26-hatch-day",
+   "id": "event-2026-12-26-chingling",
    "category": "event",
    "region": "global",
    "timeMode": "local",
    "start": "2026-12-26T11:00:00",
    "end": "2026-12-26T17:00:00",
    "title": {
-    "ko": "부화데이",
-    "ja": "ふかの日",
-    "en": "Hatch Day",
-    "zh-Hant": "孵化日",
-    "zh-Hans": "孵化日",
-    "fr": "Journée Éclosion",
-    "de": "Schlüpftag",
-    "es": "Día de eclosiones",
-    "it": "Giornata della schiusa"
+    "ko": "랑딸랑 부화데이",
+    "ja": "リーシャンふかの日",
+    "en": "Chingling Hatch Day",
+    "zh-Hant": "鈴鐺響孵化日",
+    "zh-Hans": "铃铛响孵化日",
+    "fr": "Journée Éclosion de Korillon",
+    "de": "Klingplim-Schlüpftag",
+    "es": "Día de eclosiones: Chingling",
+    "it": "Giornata della schiusa dedicata a Chingling"
    },
    "label": {
     "ko": "이벤트",
@@ -7787,28 +8017,93 @@
    },
    "summary": {},
    "priority": [],
-   "pokemonRefs": [],
+   "pokemonRefs": [
+    {
+     "dex": 433,
+     "formId": "normal"
+    }
+   ],
    "sourceUrl": "https://pokemongo.com/news",
    "footnoteIds": [],
    "alarmPresetsMin": [
     60,
     0
    ],
+   "sources": [
+    "https://pokemongo.com/news/chingling-hatch-day-2026",
+    "https://pokemongo.com/ko/news/chingling-hatch-day-2026",
+    "https://leekduck.com/events/chingling-hatch-day-2026/"
+   ],
    "about": {
-    "ko": "부화 데이(12/26 11:00~17:00 현지). 정해진 포켓몬이 알에서 잘 나오는 날이에요. 주인공 포켓몬과 보너스는 아직 발표 전이에요(보통 알 부화 거리 단축 같은 보너스가 붙어요).",
-    "ja": "孵化デイ（12/26 11:00〜17:00 現地）。特定のポケモンがタマゴから生まれやすい日。対象ポケモンとボーナスはまだ未発表（ふだんは孵化距離短縮などのボーナスが付きます）。",
-    "en": "Hatch Day (Dec 26, 11:00–17:00 local): a featured Pokémon hatches more often from Eggs. The Pokémon and bonuses haven't been announced yet (usually things like reduced hatch distance).",
-    "zh-Hant": "孵化日（12/26 11:00～17:00 當地）：指定寶可夢更容易從蛋中孵出。主角寶可夢與加成尚未公布（通常會有孵蛋距離縮短等加成）。",
-    "zh-Hans": "孵化日（12/26 11:00～17:00 当地）：指定宝可梦更容易从蛋中孵出。主角宝可梦与加成尚未公布（通常会有孵蛋距离缩短等加成）。",
-    "fr": "Journée Éclosion (26/12 de 11 h à 17 h, heure locale) : un Pokémon vedette éclot plus souvent des Œufs. Pokémon et bonus pas encore annoncés (en général, distance d'éclosion réduite).",
-    "de": "Schlüpftag (26.12., 11–17 Uhr Ortszeit): Ein bestimmtes Pokémon schlüpft häufiger aus Eiern. Pokémon und Boni noch nicht angekündigt (meist z. B. kürzere Schlüpfdistanz).",
-    "es": "Día de Eclosión (26/12 de 11:00 a 17:00, hora local): un Pokémon protagonista eclosiona más a menudo. El Pokémon y las bonificaciones aún no se han anunciado (suelen reducir la distancia de eclosión).",
-    "it": "Giornata delle schiuse (26/12 dalle 11:00 alle 17:00, ora locale): un Pokémon protagonista si schiude più spesso dalle Uova. Pokémon e bonus non ancora annunciati (di solito distanza di schiusa ridotta)."
+    "ko": "랑딸랑이 2km 알에서 훨씬 잘 나오고 이로치 랑딸랑이 나올 확률도 올라가요(12/26 11:00~17:00 현지). 보너스는 다른 이벤트·GO 패스 보너스와 겹치지 않아요. 무료 시간제한 리서치(부화장치·XP)는 17:00까지 받기. 유료 리서치(현지 가격)는 알 부화 거리 1/4.",
+    "ja": "2kmタマゴからリーシャンがとても孵りやすく、色違いの確率もアップ（12/26 11:00〜17:00 現地）。ボーナスは他のイベント・GOパスのボーナスと重複しません。無料のタイムチャレンジ（ふかそうち・XP）は17:00までに受け取り。有料リサーチ（現地価格）はタマゴ孵化距離1/4。",
+    "en": "Chingling hatches far more often from 2 km Eggs, with a higher Shiny chance (Dec 26, 11:00–17:00 local). Bonuses don’t stack with other event or GO Pass bonuses. Claim the free Timed Research (Incubator, XP) by 17:00. Paid Timed Research (local price) gives 1/4 Egg hatch distance.",
+    "zh-Hant": "鈴鐺響更容易從2公里蛋孵出，色違機率也提高（12/26 11:00～17:00 當地）。加成不與其他活動或GO Pass加成疊加。免費限時調查（孵化器・XP）請在17:00前領取。付費調查（當地價格）可讓孵蛋距離變為1/4。",
+    "zh-Hans": "铃铛响更容易从2公里蛋孵出，异色概率也提高（12/26 11:00～17:00 当地）。加成不与其他活动或GO Pass加成叠加。免费限时调查（孵化器・XP）请在17:00前领取。付费调查（当地价格）可让孵蛋距离变为1/4。",
+    "fr": "Korillon éclot bien plus souvent des Œufs 2 km, avec plus de chances de chromatique (26/12, 11 h–17 h, heure locale). Les bonus ne se cumulent pas avec ceux d’autres évènements ou du Passe GO. Récupérez l’Étude ponctuelle gratuite (Incubateur, XP) avant 17 h. L’Étude payante (prix local) donne une distance d’éclosion ÷4.",
+    "de": "Klingplim schlüpft viel häufiger aus 2-km-Eiern, mit höherer Shiny-Chance (26. Dez., 11–17 Uhr Ortszeit). Boni sind nicht mit anderen Event- oder GO-Pass-Boni kombinierbar. Kostenlose befristete Forschung (Brutmaschine, EP) bis 17 Uhr abholen. Kostenpflichtige Forschung (lokaler Preis): 1/4 Schlüpfdistanz.",
+    "es": "Chingling eclosiona mucho más a menudo de Huevos de 2 km, con más probabilidad de variocolor (26 dic., 11:00–17:00, hora local). Las bonificaciones no se acumulan con las de otros eventos ni del Pase de GO. Reclama la investigación temporal gratuita (Incubadora, PX) antes de las 17:00. La investigación de pago (precio local) da distancia de eclosión 1/4.",
+    "it": "Chingling si schiude molto più spesso dalle Uova da 2 km, con più probabilità di cromatico (26 dic., 11:00–17:00 ora locale). I bonus non si sommano a quelli di altri eventi o del Biglietto GO. Riscatta la ricerca a tempo gratuita (Incubatrice, PE) entro le 17:00. La ricerca a pagamento (prezzo locale) dà distanza di schiusa 1/4."
    },
    "detailSources": [
-    "https://pokemongo.com/news/save-the-date-s25",
-    "https://leekduck.com/events/hatch-day-december-2026/",
-    "https://leekduck.com/events/"
+    "https://pokemongo.com/news/chingling-hatch-day-2026",
+    "https://leekduck.com/events/chingling-hatch-day-2026/"
+   ],
+   "spawnGroups": [
+    {
+     "kind": "egg",
+     "mons": [
+      {
+       "dex": 433,
+       "formId": "normal",
+       "shiny": true
+      }
+     ]
+    }
+   ],
+   "bonuses": [
+    {
+     "code": "egg_distance_half",
+     "text": {
+      "ko": "알 부화 거리 1/2",
+      "ja": "タマゴ孵化距離1/2",
+      "en": "1/2 Egg hatch distance",
+      "zh-Hant": "孵蛋距離1/2",
+      "zh-Hans": "孵蛋距离1/2",
+      "fr": "Distance d'éclosion ÷2",
+      "de": "1/2 Schlüpfdistanz",
+      "es": "Distancia de eclosión 1/2",
+      "it": "Distanza di schiusa 1/2"
+     }
+    },
+    {
+     "code": "custom",
+     "text": {
+      "ko": "알 부화 시 사탕 2배",
+      "ja": "タマゴ孵化でアメ2倍",
+      "en": "2× Candy from hatching Eggs",
+      "zh-Hant": "孵蛋糖果2倍",
+      "zh-Hans": "孵蛋糖果2倍",
+      "fr": "Bonbons ×2 à l’éclosion",
+      "de": "2× Bonbons beim Schlüpfen",
+      "es": "Caramelos ×2 al eclosionar",
+      "it": "Caramelle ×2 dalla schiusa"
+     }
+    },
+    {
+     "code": "custom",
+     "text": {
+      "ko": "포켓스톱에서 2km 알이 더 잘 나옴",
+      "ja": "ポケストップで2kmタマゴが出やすい",
+      "en": "More 2 km Eggs from PokéStops",
+      "zh-Hant": "補給站更容易獲得2公里蛋",
+      "zh-Hans": "宝可补给站更容易获得2公里蛋",
+      "fr": "Plus d’Œufs 2 km aux PokéStops",
+      "de": "Mehr 2-km-Eier an PokéStops",
+      "es": "Más Huevos de 2 km en Poképaradas",
+      "it": "Più Uova da 2 km dai PokéStop"
+     }
+    }
    ]
   },
   {
