@@ -1,0 +1,27 @@
+Copyright (c) 2026 Trainer Note. All rights reserved.
+
+This repository holds data files made for the Trainer Note app only
+(schedules, raid lists and other curated data) and its information pages.
+
+- You may NOT copy, redistribute, republish, sell, or build other apps or
+  services from these files, in whole or in part, without written permission.
+- You may NOT use these files to train, fine-tune or evaluate machine-learning
+  or AI models, or include them in datasets.
+- Reading the information pages (privacy policy, account deletion) is of course fine.
+
+Pokémon and Pokémon GO are trademarks of their respective owners. Trainer Note is an
+unofficial fan tool and is not affiliated with Niantic, Scopely, Nintendo, Creatures,
+GAME FREAK or The Pokémon Company. Game facts themselves (names, numbers, dates) belong
+to their owners; this license covers our selection, arrangement and wording.
+
+---
+요약 (9개 언어)
+ko: 트레이너 노트 앱 전용 데이터입니다. 허락 없이 복제·재배포·다른 앱/서비스 제작·AI 학습에 쓸 수 없습니다.
+ja: Trainer Noteアプリ専用のデータです。無断での複製・再配布・他アプリ/サービスへの利用・AI学習への利用を禁じます。
+en: Data for the Trainer Note app only. No copying, redistribution, use in other apps/services, or AI training without permission.
+zh-Hant: 本資料僅供Trainer Note應用程式使用。未經許可，禁止複製、再散布、用於其他應用/服務或AI訓練。
+zh-Hans: 本数据仅供Trainer Note应用使用。未经许可，禁止复制、再分发、用于其他应用/服务或AI训练。
+fr: Données réservées à l’app Trainer Note. Copie, redistribution, usage dans d’autres apps/services ou entraînement d’IA interdits sans autorisation.
+de: Daten ausschließlich für die App Trainer Note. Kopieren, Weitergeben, Nutzung in anderen Apps/Diensten oder KI-Training ohne Erlaubnis verboten.
+es: Datos solo para la app Trainer Note. Prohibido copiar, redistribuir, usar en otras apps/servicios o entrenar IA sin permiso.
+it: Dati riservati all’app Trainer Note. Vietati copia, ridistribuzione, uso in altre app/servizi o addestramento di IA senza permesso.

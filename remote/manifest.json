@@ -1,0 +1,77 @@
+{
+ "schemaVersion": 2,
+ "publishedAt": "2026-12-09T00:17:51Z",
+ "minAppVersion": "1.0.0",
+ "files": [
+  {
+   "path": "events.json",
+   "version": 42,
+   "sha256": "db1693077a8f7e10aeb781f6f5d0c8f077b9af062bbbb4cd2075e114adb65f07"
+  },
+  {
+   "path": "raids.json",
+   "version": 44,
+   "sha256": "91d692e5867d76f1bc57a9d4afdaa32d0ce31ac1e9699038e3cbd49adc10cef7"
+  },
+  {
+   "path": "config.json",
+   "version": 14,
+   "sha256": "5976e74de0673595914521258009c87e9e2a1f09a10f7bb338415898f691bda5"
+  },
+  {
+   "path": "footnotes_remote.json",
+   "version": 4,
+   "sha256": "eccf89c2f81e195f3aaa6f566c5ada96c6911e7222b4db316e25e707deb2a59f"
+  },
+  {
+   "path": "shop.json",
+   "version": 6,
+   "sha256": "ddaa31a152448b928f306a1b296815a1e3b645ffc7c96af29288686622f4e5e8"
+  },
+  {
+   "path": "rocket.json",
+   "version": 3,
+   "sha256": "da09ba22f22c6c99388aa49adf33db691f94d967f77d557b8276d4b95f68ca9d"
+  },
+  {
+   "path": "eggs.json",
+   "version": 4,
+   "sha256": "546e568d43d8668a4c7d1930ab72d2db2238b60c0851fa36318eace0213a06b7"
+  },
+  {
+   "path": "research.json",
+   "version": 5,
+   "sha256": "6a549462c10d8ef01b5581f041c575c27d5ebafe0d9b310cc906888885277263"
+  },
+  {
+   "path": "form_moves.json",
+   "version": 3,
+   "sha256": "f1009d1b7d28defeb37741808f51da11bf2c7c6630008e2ba46e0443e38fa382"
+  },
+  {
+   "path": "medal_notes.json",
+   "version": 3,
+   "sha256": "8b7898be15683b66fac8ac8a786570dd43a5c361e1f0ee02161bf9b2419a99fd"
+  },
+  {
+   "path": "world_clock.json",
+   "version": 3,
+   "sha256": "28769d52aa0144e22a8a6cfce5a865ffc60b1f55b95d5d20a94946ad1f1d5399"
+  },
+  {
+   "path": "themes.json",
+   "version": 9,
+   "sha256": "003eb69116f7746453ef092456bdd0a2eb69f5ac7e537906bcb613628119d512"
+  },
+  {
+   "path": "trade_rules.json",
+   "version": 3,
+   "sha256": "87a33b418ef5bc12ada1a095416a2407379fba4a84ae3b1a46b9d20dac2a071a"
+  },
+  {
+   "path": "intro_tips.json",
+   "version": 5,
+   "sha256": "e6bfffdcc8332aea47841ed8c6e31aee5c2f09cdfa02e37dfe21f9eed65fa763"
+  }
+ ]
+}
