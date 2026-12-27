@@ -1,17 +1,17 @@
 {
  "schemaVersion": 2,
- "publishedAt": "2026-12-21T00:00:37Z",
+ "publishedAt": "2026-12-27T23:58:38Z",
  "minAppVersion": "1.0.0",
  "files": [
   {
    "path": "events.json",
-   "version": 47,
-   "sha256": "ea63bc508995ebe98983d34a0ed7ad050942a8293a5d9c05e6437f68792b15b7"
+   "version": 48,
+   "sha256": "5b7d3fb1f164f0dec85a5fdc53279b6b01525dd866cea4626a5ae2598cd656eb"
   },
   {
    "path": "raids.json",
-   "version": 49,
-   "sha256": "74ee88f9b26ae62e6a81e862b269ea742b0caa42b2b83bd0c096ee0a6a6fd5c2"
+   "version": 50,
+   "sha256": "d544afa495d910dc266bebe5b28965df7bbb0c560ebab5d73ee655d9b65683ed"
   },
   {
    "path": "config.json",
