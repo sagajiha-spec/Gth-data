@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "publishedAt": "2026-12-27T23:58:38Z",
+ "publishedAt": "2026-12-28T11:32:45Z",
  "minAppVersion": "1.0.0",
  "files": [
   {
@@ -70,8 +70,8 @@
   },
   {
    "path": "intro_tips.json",
-   "version": 5,
-   "sha256": "e6bfffdcc8332aea47841ed8c6e31aee5c2f09cdfa02e37dfe21f9eed65fa763"
+   "version": 6,
+   "sha256": "5853a4b276614592732259d1334eb056b95c0d60f0d3065d0c9e6e7b74a5c479"
   }
  ]
 }
