@@ -1,17 +1,17 @@
 {
  "schemaVersion": 2,
- "publishedAt": "2026-12-28T11:32:45Z",
+ "publishedAt": "2026-12-30T00:35:22Z",
  "minAppVersion": "1.0.0",
  "files": [
   {
    "path": "events.json",
-   "version": 48,
-   "sha256": "5b7d3fb1f164f0dec85a5fdc53279b6b01525dd866cea4626a5ae2598cd656eb"
+   "version": 51,
+   "sha256": "844116bcf66e6881159cb78a0908dfc19aad844bc90b2404cd7dab2dd48e490d"
   },
   {
    "path": "raids.json",
-   "version": 50,
-   "sha256": "d544afa495d910dc266bebe5b28965df7bbb0c560ebab5d73ee655d9b65683ed"
+   "version": 53,
+   "sha256": "e3e88b4c235832216b6bba71fca07d6d52717a55f482b7a821876ce31f14b2a6"
   },
   {
    "path": "config.json",
@@ -35,13 +35,13 @@
   },
   {
    "path": "eggs.json",
-   "version": 4,
-   "sha256": "546e568d43d8668a4c7d1930ab72d2db2238b60c0851fa36318eace0213a06b7"
+   "version": 5,
+   "sha256": "5467fc0c6d0d350be154b2a28ebbe5bed299d086d3bd4f1e632aeaa2cd68bef6"
   },
   {
    "path": "research.json",
-   "version": 5,
-   "sha256": "6a549462c10d8ef01b5581f041c575c27d5ebafe0d9b310cc906888885277263"
+   "version": 6,
+   "sha256": "a22c5b210f75ccb18d708984f3701c2bf928ca69947dbc62e9a115c3ff6fa216"
   },
   {
    "path": "form_moves.json",
